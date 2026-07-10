@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NetherX - Minecraft Premium Cheat</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Tahoma, sans-serif; }
+    body { background: #0f0f0f; color: #fff; line-height: 1.8; }
+    a { text-decoration: none; color: inherit; }
+
+    header {
+      background: linear-gradient(90deg, #111, #1a1a1a);
+      border-bottom: 2px solid #ff7a00;
+      padding: 20px 40px;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #ff7a00;
+      text-shadow: 0 0 10px rgba(255,122,0,0.4);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: #fff;
+      transition: 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ff7a00;
+    }
+
+    .hero {
+      min-height: 70vh; /* Reduced height slightly */
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 60px 20px;
+      background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.85)),
+        url('https://s6.uupload.ir/files/2026-07-08_10.00.56_dy12.png') center/cover no-repeat; /* Changed background image */
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      margin-bottom: 20px;
+      color: #ff7a00;
+    }
+
+    .hero p {
+      font-size: 20px;
+      color: #ddd;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #ff7a00;
+      color: #fff;
+      padding: 14px 30px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 0 15px rgba(255,122,0,0.25);
+      cursor: pointer; /* Added for buttons */
+    }
+
+    .btn:hover {
+      background: #ff9500;
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 70px 20px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 34px;
+      color: #ff7a00;
+      margin-bottom: 40px;
+    }
+
+    .products-single { /* Modified for single product */
+      max-width: 500px; /* Centered and smaller width */
+      margin: auto;
+      background: #181818;
+      border: 1px solid #2b2b2b;
+      border-radius: 16px;
+      padding: 30px;
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .products-single:hover {
+      transform: translateY(-8px);
+      border-color: #ff7a00;
+      box-shadow: 0 0 20px rgba(255,122,0,0.18);
+    }
+
+    .products-single h3 {
+      color: #ff7a00;
+      margin-bottom: 15px;
+      font-size: 28px;
+    }
+
+    .products-single p {
+      color: #ccc;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .products-single .price {
+      font-size: 30px;
+      font-weight: bold;
+      margin-bottom: 25px;
+      color: #fff;
+    }
+
+    .payment-info {
+      max-width: 700px;
+      margin: 50px auto; /* Added margin top/bottom */
+      background: #181818;
+      padding: 30px;
+      border-radius: 16px;
+      border: 1px solid #2a2a2a;
+      text-align: center;
+    }
+
+    .payment-info h3 {
+      color: #ff7a00;
+      margin-bottom: 20px;
+      font-size: 26px;
+    }
+
+    .payment-info p {
+      color: #ddd;
+      font-size: 17px;
+      margin-bottom: 15px;
+    }
+
+    .payment-details {
+      background: #101010;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      border: 1px dashed #333;
+    }
+
+    .payment-details span {
+      font-weight: bold;
+      color: #ff7a00;
+      font-size: 19px;
+    }
+
+    .contact-links {
+      max-width: 700px;
+      margin: 50px auto;
+      text-align: center;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .contact-links .btn {
+      background: #2a2a2a;
+      border: 2px solid #ff7a00;
+      color: #ff7a00;
+      padding: 12px 25px;
+      font-size: 16px;
+    }
+
+    .contact-links .btn:hover {
+      background: #ff7a00;
+      color: #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px;
+      background: #0a0a0a;
+      color: #999;
+      border-top: 1px solid #222;
+      margin-top: 60px; /* Add margin to footer */
+    }
+
+    @media (max-width: 768px) {
+      .hero h1 { font-size: 36px; }
+      .hero p { font-size: 17px; }
+      .navbar { flex-direction: column; gap: 15px; }
+      .nav-links { flex-wrap: wrap; justify-content: center; }
+      .products-single { padding: 25px; }
+      .products-single .price { font-size: 26px; }
+      .payment-info { padding: 20px; }
+      .contact-links { flex-direction: column; align-items: center; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="navbar">
+      <div class="logo">NetherX</div>
+      <div class="nav-links">
+        <a href="#home">خانه</a>
+        <a href="#product">محصول</a>
+        <a href="#payment">خرید</a>
+        <a href="#contact">پشتیبانی</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>چیت حرفه‌ای NetherX</h1>
+      <p>بهترین ابزار برای تسلط بر دنیای ماینکرفت با قابلیت‌های منحصر به فرد.</p>
+      <a href="#product" class="btn">مشاهده جزئیات</a>
+    </div>
+  </section>
+
+  <section id="product">
+    <h2 class="section-title">محصول ویژه</h2>
+    <div class="products-single">
+      <h3>چیت حرفه‌ای NetherX</h3>
+      <p>این محصول شامل تمامی قابلیت‌های پیشرفته برای ارتقاء تجربه بازی شما در ماینکرفت است. نصب آسان و پشتیبانی ۲۴/۷.</p>
+      <div class="price">120,000 تومان</div>
+      <a href="#payment" class="btn">خرید و پرداخت</a>
+    </div>
+  </section>
+
+  <section id="payment">
+    <h2 class="section-title">روش پرداخت</h2>
+    <div class="payment-info">
+      <h3>اطلاعات حساب برای پرداخت</h3>
+      <p>لطفاً مبلغ ۱۲۰,۰۰۰ تومان را به شماره کارت زیر واریز نمایید:</p>
+      <div class="payment-details">
+        <span>شماره کارت: </span> <span>6219861350180450</span>
+      </div>
+      <p>به نام: <span>آرشام صادقی</span></p>
+      <p style="font-size: 14px; color: #aaa;">(لطفاً پس از واریز، رسید را به پشتیبانی در بله ارسال کنید)</p>
+        <p style="font-size: 14px; color: #aaa;">@dipper_pin</p>
+    </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 NetherX - تمامی حقوق محفوظ است
+  </footer>
+
+</body>
+</html>
